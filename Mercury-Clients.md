@@ -1,4 +1,4 @@
-# Running on VarAC
+# Running with VarAC
 
 With VarAC open, click on ``Settings`` -> ``RIG Control and VARA Configurations``
 
